@@ -16,7 +16,7 @@ You can:
 ## ⚙ How to use
 
 ### ✅ Recommended: Windows `.exe` version
-1. Download and run `extractor_gui.exe`
+1. Download and run `HarExtractor.exe`
 2. Open your browser (Chrome / Edge / Firefox), press `F12`, go to `Network` tab
 3. Reload the target page and filter by `img`
 4. Right-click → `Save all as HAR with content`
@@ -26,8 +26,8 @@ You can:
 Works without Python. No installation needed.
 
 ### 🐍 Alternative: Run from source
-- `pip install haralyzer pillow`
-- `python extractor_gui.py`
+- `pip install -r requirements.txt`
+- `python main.py`
 
 ## 🤖 Why this was created
 
@@ -85,7 +85,7 @@ IHAR извлекает изображения, закодированные в 
 **EN:**
 
 ### 🟢 If you use the `.exe` version:
-1. Run `extractor_gui.exe`
+1. Run `HarExtractor.exe`
 2. In browser, press `Ctrl+Shift+I` (or `F12`) → go to `Network` tab
 3. Reload the page, filter by `img`
 4. Right-click → `Save all as HAR with content`
@@ -93,13 +93,13 @@ IHAR извлекает изображения, закодированные в 
 6. Click `IMPORT` — images will be extracted to selected folder
 
 ### 🐍 If you run from source:
-- `pip install haralyzer pillow`
-- `python extractor_gui.py`
+- `pip install -r requirements.txt`
+- `python main.py`
 
 **RU:**
 
 ### 🟢 Если у вас `.exe`:
-1. Запустите `extractor_gui.exe`
+1. Запустите `HarExtractor.exe`
 2. В браузере нажмите `Ctrl+Shift+I` (или `F12`), вкладка `Сеть (Network)`
 3. Обновите страницу, установите фильтр `img`
 4. ПКМ → `Сохранить как HAR с содержимым (Save all as HAR with content)`
@@ -107,8 +107,8 @@ IHAR извлекает изображения, закодированные в 
 6. Нажмите `IMPORT` — изображения появятся в выбранной папке
 
 ### 🐍 Если запускаете из кода:
-- `pip install haralyzer pillow`
-- `python extractor_gui.py`
+- `pip install -r requirements.txt`
+- `python main.py`
 
 ## 💡 Почему это сделано
 
@@ -123,7 +123,7 @@ IHAR извлекает изображения, закодированные в 
 - Исходный код открыт — вы можете изменять, распространять и собирать под себя
 - **Обязательное условие**: сохранять указание автора и лицензии GPLv3
 - При переработке проекта необходимо предоставить исходный код
-- Программа разработана автором самостоятельно, с применением LLM-ассистентов для генерации шаблонов. Все архитектурные решения — авторские.
+- Программа разработана автором самостоятельно, с применением LLM-ассистентов (например, ChatGPT) для генерации шаблонов. Все архитектурные решения — авторские.
 
 ---
 

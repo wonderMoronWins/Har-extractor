@@ -9,8 +9,11 @@ dist/
 *.spec
 *.exe
 
-# Locale compiled files
+# Locale compiled files.
+# Generated catalogs are ignored by default, but the ones under locale/ are
+# committed so the app runs from source without a separate compile step.
 *.mo
+!locale/**/*.mo
 
 # Logs & temp
 *.log
